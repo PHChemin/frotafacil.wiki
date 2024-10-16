@@ -1,5 +1,5 @@
 ## Tema do Sistema
-O FrotaFácil é um sistema de gestão de frotas voltado para empresas de transporte e caminhoneiros autônomos. Ele foi criado para resolver o problema comum de desorganização e ineficiência na gestão de caminhões e motoristas, oferecendo uma solução simples e eficaz. O FrotaFácil surge como uma ferramenta essencial para otimizar esses processos e aumentar a transparência na administração da frota.
+O FrotaFácil é um sistema de gestão de frotas voltado para empresas de transporte e caminhoneiros autônomos. Ele foi criado para resolver o problema comum de desorganização e ineficiência na gestão de caminhões e motoristas. O FrotaFácil surge como uma ferramenta essencial para otimizar esses processos e aumentar a transparência na administração da frota.
 
 Este tema é particularmente relevante para mim, pois vivencio diariamente as dificuldades de gestão enfrentadas por familiares que possuem caminhões. Essa experiência me levou a perceber a necessidade de otimização na administração de frotas, evitando erros financeiros que podem impactar a lucratividade e a eficiência operacional.
 
@@ -30,4 +30,3 @@ O desenvolvimento do FrotaFácil será realizado utilizando as seguintes tecnolo
 * PHP
 * TailWind CSS
 * MySql
-Tendo escolhido utilizar Docker, Docker Compose e PHP devido à sua importância como requisitos fundamentais do projeto. Optei também, pelo Tailwind CSS devido à sua capacidade de criar interfaces bonitas e modernas. Por fim, escolhemos o MySQL por sua confiabilidade e eficiência no gerenciamento de dados.
