@@ -4,9 +4,9 @@ O FrotaFácil se concentra em duas atividades principais: a criação de frotas 
   
 ### Criação de frotas
   
-![DiagramaCriacaoFrota](https://github.com/user-attachments/assets/6f1a8157-73a5-4309-94cc-013a5a67037c)
-  
+![DiagramaFrota](https://github.com/user-attachments/assets/593a0671-5978-46ff-a9b0-b745597cce3a)
   
 ### Viagem
   
-![DiagramaViagem](https://github.com/user-attachments/assets/68bee340-2e9e-4ba3-b01e-3d5393723710)
+![DiagramaViagem](https://github.com/user-attachments/assets/00322ca3-4580-49b3-8f23-f957ec8d6200)
+
