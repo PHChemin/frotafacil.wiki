@@ -30,6 +30,6 @@ Com a implementação do FrotaFácil, espera-se que os usuários tenham uma gest
 ## Requisitos Técnicos
 O desenvolvimento do FrotaFácil será realizado utilizando as seguintes tecnologias:
 * Docker e Docker Compose
-* PHP
+* PHP e PHPUnit
 * TailWind CSS
 * MySql
