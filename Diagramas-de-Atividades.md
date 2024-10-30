@@ -1,5 +1,8 @@
-## Vídeo Explicativo
-https://youtu.be/vVjMGXfHr3E
+## Vídeos  
+### Explicativo
+https://youtu.be/vVjMGXfHr3E  
+### Adicional  
+
 ## Sobre as atividades e diagramas
 O FrotaFácil se concentra em duas atividades principais: a criação de frotas e a realização de viagens. Abaixo, você encontrará diagramas detalhando cada atividade e um vídeo explicativo com mais informações.
   
@@ -9,5 +12,8 @@ O FrotaFácil se concentra em duas atividades principais: a criação de frotas 
   
 ### Viagem
   
-![DiagramaViagem](https://github.com/user-attachments/assets/00322ca3-4580-49b3-8f23-f957ec8d6200)
-
+![DiagramaViagem](https://github.com/user-attachments/assets/e367f737-f3e3-4a50-a088-aa93241c679c)
+  
+### Possíveis Manutenções
+  
+![DiagramaPossiveisManutençoes](https://github.com/user-attachments/assets/bb17ec05-9022-4bf4-aa5d-f6813410a700)
