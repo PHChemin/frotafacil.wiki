@@ -4,4 +4,5 @@ FrotaFácil é um projeto desenvolvido para oferecer aos gestores de frotas maio
 Saiba mais:  
 **1.** [Descrição](https://github.com/PHChemin/frotafacil/wiki/Descrição-do-Projeto)  
 **2.** [Diagramas de Atividades](https://github.com/PHChemin/frotafacil/wiki/Diagramas-de-Atividades)  
-**3.** [Mantenedor](https://github.com/PHChemin/frotafacil/wiki/Mantenedor)
+**3.** [Modelo do Bando de Dados](https://github.com/PHChemin/frotafacil/wiki/Modelo-do-Banco-de-Dados)  
+**4.** [Mantenedor](https://github.com/PHChemin/frotafacil/wiki/Mantenedor)
