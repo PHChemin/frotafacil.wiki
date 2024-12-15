@@ -31,5 +31,5 @@ Com a implementação do FrotaFácil, espera-se que os usuários tenham uma gest
 O desenvolvimento do FrotaFácil será realizado utilizando as seguintes tecnologias:
 * Docker e Docker Compose
 * PHP e PHPUnit
-* TailWind CSS
+* Bootstrap
 * MySql
