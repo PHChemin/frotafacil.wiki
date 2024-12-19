@@ -11,7 +11,7 @@
 * Exclusão de frotas
 
 ### PRs da Entrega
-[CRUD Frotas](https://github.com/PHChemin/frotafacil/pull/13)  
+[CRUD Frotas](https://github.com/PHChemin/frotafacil/pull/15)  
   
 ### Dados dos usuários
  Para os dados de usuários e frota foram criados populates, neste populate é criado três usuários, dois gestor e um motorista.  
