@@ -7,5 +7,5 @@ Saiba mais:
 **3.** [Modelo do Bando de Dados](https://github.com/PHChemin/frotafacil/wiki/Modelo-do-Banco-de-Dados)  
 **4.** [Autenticação e Área Restrita](https://github.com/PHChemin/frotafacil/wiki/Autentica%C3%A7%C3%A3o-e-%C3%A1rea-restrita)  
 **5.** [CRUD Frota](https://github.com/PHChemin/frotafacil/wiki/CRUD-Frotas)  
-**5.** [Relação 1xN](https://github.com/PHChemin/frotafacil/wiki/Rela%C3%A7%C3%A3o-1xN)  
-**6.** [Mantenedor](https://github.com/PHChemin/frotafacil/wiki/Mantenedor)
+**6.** [Relação 1xN](https://github.com/PHChemin/frotafacil/wiki/Rela%C3%A7%C3%A3o-1xN)  
+**7.** [Mantenedor](https://github.com/PHChemin/frotafacil/wiki/Mantenedor)
