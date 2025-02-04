@@ -8,4 +8,5 @@ Saiba mais:
 **4.** [Autenticação e Área Restrita](https://github.com/PHChemin/frotafacil/wiki/Autentica%C3%A7%C3%A3o-e-%C3%A1rea-restrita)  
 **5.** [CRUD Frota](https://github.com/PHChemin/frotafacil/wiki/CRUD-Frotas)  
 **6.** [Relação 1xN](https://github.com/PHChemin/frotafacil/wiki/Rela%C3%A7%C3%A3o-1xN)  
-**7.** [Mantenedor](https://github.com/PHChemin/frotafacil/wiki/Mantenedor)
+**7.** [Upload de Imagem](https://github.com/PHChemin/frotafacil/wiki/Upload-de-Imagem)  
+**8.** [Mantenedor](https://github.com/PHChemin/frotafacil/wiki/Mantenedor)
