@@ -1,6 +1,6 @@
 ## Vídeo
 ### Explicativo
-https://youtu.be/QWWXE36qwFI
+
 
 ## Informações da entrega
 ### Sobre
