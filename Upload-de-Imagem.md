@@ -10,7 +10,8 @@
 * Testes da feature
 
 ### PRs da Entrega
-[Upload de Imagem](https://github.com/PHChemin/frotafacil/pull/23)
+[Upload de Imagem](https://github.com/PHChemin/frotafacil/pull/23)   
+[Upload de Imagem (testes)](https://github.com/PHChemin/frotafacil/pull/25)
   
 ### Dados dos usuários
  Para os dados de usuário foi criado um populate, onde é criado um motorista sem informações de seu perfil e avatar padrão.
